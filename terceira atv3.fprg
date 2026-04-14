@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:10:52 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODEwOzIwMjYtMDQtMTM7IjAyOjA4OjEyICI7Mjg0Ng=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODEwOzIwMjYtMDQtMTM7IjAzOjEwOjUyICI7MTsyOTUy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorProduto, percentual, comissao" type="Real" array="False" size=""/>
+            <output expression="&quot;escreva o valor do produto&quot;" newline="True"/>
+            <input variable="valorProduto"/>
+            <output expression="&quot;escrever o valor pencertual de comiss&#227;om&quot;" newline="True"/>
+            <input variable="Percentual"/>
+            <if expression="valorProduto&lt;=5000">
+                <then>
+                    <assign variable="comissao" expression="valorProduto * 0.5"/>
+                    <output expression="&quot;a comissao do vendedor ser&#225;: R$&quot; &amp; comissao" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="comissao" expression="valorProduto *0.10"/>
+                    <output expression="&quot;A comiss&#227;o do vendendedor ser&#225; R$&quot; &amp; comissao" newline="True"/>
+                </else>
+            </if>
+            <assign variable="comissao" expression="valorProduto *(percentual/100)"/>
+            <output expression="&quot;a comiss&#227;o &#233; &quot; &amp; comissao" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

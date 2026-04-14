@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 02:06:01 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODEwOzIwMjYtMDQtMTM7IjAxOjQ3OjMzICI7Mjg1MQ=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODEwOzIwMjYtMDQtMTM7IjAyOjA2OjAxICI7MTsyOTUw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="base, altura, volume" type="Real" array="False" size=""/>
+            <output expression="&quot;digite o valor da base&quot;" newline="True"/>
+            <input variable="base"/>
+            <output expression="&quot;digite o valor da altura&quot;" newline="True"/>
+            <input variable="altura"/>
+            <output expression="&quot;digite o  valor da largura&quot;" newline="True"/>
+            <assign variable="volume" expression="base * altura* largura"/>
+            <output expression="&quot;o valume &#233; igual a:&quot; &amp; volume" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
